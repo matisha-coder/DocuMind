@@ -1,0 +1,20 @@
+# Environment
+.env
+venv/
+env/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+
+# Streamlit
+.streamlit/
+
+# Data (uploaded PDFs, temp vector stores)
+data/*
+!data/.gitkeep
+
+# IDE
+.vscode/
+.idea/
